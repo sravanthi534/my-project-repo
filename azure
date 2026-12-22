@@ -1,0 +1,36 @@
+yum install git -y 
+y means yes , without our permission we can install it before
+ to track every file except one file we use command called git ignore 
+we can ignore multiple files also
+vim .gitignore
+here we place the files which we are ignoring
+--
+how to untrack the file 
+already tracking file that we should untrck
+git rm --cached <file>
+----------
+git reset
+what we commited latest that will go to reset
+inorder to delete recent commits we use git reset
+git reset --hard HEAD~1
+it deletes the laest commit , we can give 2,3 ..
+i just wanted to delete only commit and the code should be remain same 
+git reset --soft HEAD~1
+it delets only commit the changesmk will remain same
+
+wevcant delete specific commits
+
+git revert will delete specific file but it saves the new commit
+it will delete the data 
+is it possible to get the file back 
+git reset --hard HEAD~1
+to restore the files after delete we use git restore filename
+chmod 751 swathi
+chmod 777 *
+------------------------------------
+after clonig the repository from GitHub no need to initialize git init
+git clone url 
+we only push complte branch 
+origin means remote repository
+git show command is used to see what we added locally
+
