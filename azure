@@ -18,8 +18,6 @@ i just wanted to delete only commit and the code should be remain same
 git reset --soft HEAD~1
 it delets only commit the changesmk will remain same
 
-wevcant delete specific commits
-
 git revert will delete specific file but it saves the new commit
 it will delete the data 
 is it possible to get the file back 
@@ -33,4 +31,13 @@ git clone url
 we only push complte branch 
 origin means remote repository
 git show command is used to see what we added locally
+we commit all files (yes)
+git commit -m "all files " . 
+it will commit the staging area files 
+to config our name we use the comamdn by default root will be there
+git config --global user.name sravanthi
+git config --global user.email sravanthi@gmail.com
+
+
+
 
