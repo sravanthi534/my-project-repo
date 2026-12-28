@@ -38,6 +38,6 @@ to config our name we use the comamdn by default root will be there
 git config --global user.name sravanthi
 git config --global user.email sravanthi@gmail.com
 
-
+sravs
 
 
